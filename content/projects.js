@@ -55,7 +55,8 @@ CONTENT.projects = [
     links: [
       { label: "Read the paper", url: "https://doi.org/10.3390/ai6090212" },
       { label: "Code on GitHub", url: "https://github.com/christakakis/post_heuristic_cancer_segmentation_refinement" },
-  ],
+    ],
+  },  
   {
     slug: "uav-thermal-synthetic-data",
     title: "Synthetic training data for drone inspection of solar panels",
@@ -123,8 +124,8 @@ CONTENT.projects = [
     stack: ["Python", "PyMuPDF", "LangChain", "LangGraph", "OpenAI API", "FAISS", "Streamlit"],
     image: "drawing:rag",
     imageAlt: "Diagram of a document flowing through retrieval into an answer",
-    links: [{ label: "Code on GitHub", url: "https://github.com/christakakis/invoice-rag" }
-  ],
+    links: [{ label: "Code on GitHub", url: "https://github.com/christakakis/invoice-rag" }],
+  },  
   {
     slug: "insect-monitoring",
     title: "Insect detection and population forecasting in greenhouses",
